@@ -1,0 +1,612 @@
+[
+    {
+        "name": "Physics",
+        "chapters": [
+            {
+                "name": "Units and Dimensions",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Kinematics",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Laws of Motion",
+                "total_lectures": 15,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Work, Energy and Power",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Center of Mass",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Rotational Motion",
+                "total_lectures": 18,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Gravitation",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Mechanical Properties of Solids",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Mechanical Properties of Fluids",
+                "total_lectures": 7,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Thermal Properties of Matter",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Thermodynamics",
+                "total_lectures": 9,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Kinetic Theory",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Oscillations",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Waves",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Electrostatics",
+                "total_lectures": 18,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Capacitance",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Current Electricity",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Moving Charges and Magnetism",
+                "total_lectures": 13,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Magnetism and Matter",
+                "total_lectures": 6,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Electromagnetic Induction",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Alternating Current",
+                "total_lectures": 7,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Electromagnetic Waves",
+                "total_lectures": 3,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Ray Optics",
+                "total_lectures": 14,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Wave Optics",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Dual Nature of Radiation and Matter",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Atoms",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Nuclei",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Semiconductors",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            }
+        ]
+    },
+    {
+        "name": "Chemistry",
+        "chapters": [
+            {
+                "name": "Some Basic Concepts of Chemistry",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Structure of Atom",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Classification of Elements",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 1,
+                "priority": 2
+            },
+            {
+                "name": "Chemical Bonding",
+                "total_lectures": 14,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "States of Matter",
+                "total_lectures": 7,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Thermodynamics",
+                "total_lectures": 9,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Equilibrium",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Redox Reactions",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Hydrogen",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "The s-Block Elements",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "The p-Block Elements (11)",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Organic Chemistry - Basic Principles",
+                "total_lectures": 15,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Hydrocarbons",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Environmental Chemistry",
+                "total_lectures": 3,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "The Solid State",
+                "total_lectures": 6,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Solutions",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Electrochemistry",
+                "total_lectures": 9,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Chemical Kinetics",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Surface Chemistry",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "General Principles of Metallurgy",
+                "total_lectures": 6,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "The p-Block Elements (12)",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "The d- and f-Block Elements",
+                "total_lectures": 8,
+                "completed_lectures": 8,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Coordination Compounds",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Haloalkanes and Haloarenes",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Alcohols, Phenols and Ethers",
+                "total_lectures": 9,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Aldehydes, Ketones and Carboxylic Acids",
+                "total_lectures": 11,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Amines",
+                "total_lectures": 7,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Biomolecules",
+                "total_lectures": 6,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Polymers",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Chemistry in Everyday Life",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            }
+        ]
+    },
+    {
+        "name": "Maths",
+        "chapters": [
+            {
+                "name": "Sets",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Relations and Functions",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Trigonometric Functions",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Complex Numbers",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Linear Inequalities",
+                "total_lectures": 4,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Permutations and Combinations",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Binomial Theorem",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Sequences and Series",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Straight Lines",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Conic Sections",
+                "total_lectures": 16,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Introduction to Three Dimensional Geometry",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Limits",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Mathematical Reasoning",
+                "total_lectures": 3,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Statistics",
+                "total_lectures": 6,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Probability",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Inverse Trigonometric Functions",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 3
+            },
+            {
+                "name": "Matrices",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Determinants",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Continuity and Differentiability",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Application of Derivatives",
+                "total_lectures": 12,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Integrals",
+                "total_lectures": 16,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Application of Integrals",
+                "total_lectures": 7,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Differential Equations",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 2
+            },
+            {
+                "name": "Vector Algebra",
+                "total_lectures": 9,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Three Dimensional Geometry",
+                "total_lectures": 10,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            },
+            {
+                "name": "Linear Programming",
+                "total_lectures": 5,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 4
+            },
+            {
+                "name": "Probability (Class 12)",
+                "total_lectures": 8,
+                "completed_lectures": 0,
+                "revision_count": 0,
+                "priority": 1
+            }
+        ]
+    }
+]

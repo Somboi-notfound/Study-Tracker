@@ -1,0 +1,1558 @@
+{
+    "Day 1": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 2": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 3": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 4": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 5": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 6": [
+        {
+            "subject": "Physics",
+            "chapter": "Kinematics",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 7": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 8": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 9": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 10": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 11": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 12": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 13": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 13,
+            "lecture_end": 14
+        }
+    ],
+    "Day 14": [
+        {
+            "subject": "Physics",
+            "chapter": "Laws of Motion",
+            "lecture_start": 15,
+            "lecture_end": 15
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 15": [
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 16": [
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 17": [
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 18": [
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 19": [
+        {
+            "subject": "Physics",
+            "chapter": "Work, Energy and Power",
+            "lecture_start": 10,
+            "lecture_end": 10
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 20": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 21": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 22": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 23": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 24": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 10,
+            "lecture_end": 11
+        }
+    ],
+    "Day 25": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 12,
+            "lecture_end": 13
+        }
+    ],
+    "Day 26": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 14,
+            "lecture_end": 15
+        }
+    ],
+    "Day 27": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 16,
+            "lecture_end": 17
+        }
+    ],
+    "Day 28": [
+        {
+            "subject": "Physics",
+            "chapter": "Rotational Motion",
+            "lecture_start": 18,
+            "lecture_end": 18
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Thermodynamics",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 29": [
+        {
+            "subject": "Physics",
+            "chapter": "Thermodynamics",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 30": [
+        {
+            "subject": "Physics",
+            "chapter": "Thermodynamics",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 31": [
+        {
+            "subject": "Physics",
+            "chapter": "Thermodynamics",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 32": [
+        {
+            "subject": "Physics",
+            "chapter": "Thermodynamics",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 33": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 34": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 35": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 36": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 37": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 38": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 39": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 13,
+            "lecture_end": 14
+        }
+    ],
+    "Day 40": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 15,
+            "lecture_end": 16
+        }
+    ],
+    "Day 41": [
+        {
+            "subject": "Physics",
+            "chapter": "Electrostatics",
+            "lecture_start": 17,
+            "lecture_end": 18
+        }
+    ],
+    "Day 42": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 43": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 44": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 45": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 46": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 47": [
+        {
+            "subject": "Physics",
+            "chapter": "Current Electricity",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 48": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 49": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 50": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 51": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 52": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 53": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 54": [
+        {
+            "subject": "Physics",
+            "chapter": "Moving Charges and Magnetism",
+            "lecture_start": 13,
+            "lecture_end": 13
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Electromagnetic Induction",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 55": [
+        {
+            "subject": "Physics",
+            "chapter": "Electromagnetic Induction",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 56": [
+        {
+            "subject": "Physics",
+            "chapter": "Electromagnetic Induction",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 57": [
+        {
+            "subject": "Physics",
+            "chapter": "Electromagnetic Induction",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 58": [
+        {
+            "subject": "Physics",
+            "chapter": "Electromagnetic Induction",
+            "lecture_start": 8,
+            "lecture_end": 8
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 59": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 60": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 61": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 62": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 63": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 10,
+            "lecture_end": 11
+        }
+    ],
+    "Day 64": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 12,
+            "lecture_end": 13
+        }
+    ],
+    "Day 65": [
+        {
+            "subject": "Physics",
+            "chapter": "Ray Optics",
+            "lecture_start": 14,
+            "lecture_end": 14
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 66": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 67": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 68": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 69": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "lecture_start": 8,
+            "lecture_end": 8
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 70": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 71": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 72": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 73": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 74": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 10,
+            "lecture_end": 11
+        }
+    ],
+    "Day 75": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 12,
+            "lecture_end": 13
+        }
+    ],
+    "Day 76": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Chemical Bonding",
+            "lecture_start": 14,
+            "lecture_end": 14
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Thermodynamics",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 77": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Thermodynamics",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 78": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Thermodynamics",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 79": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Thermodynamics",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 80": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Thermodynamics",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 81": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 82": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 83": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 84": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 85": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 86": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Equilibrium",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 87": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (11)",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 88": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (11)",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 89": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (11)",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 90": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (11)",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 91": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 92": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 93": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 94": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 95": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 96": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 97": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 13,
+            "lecture_end": 14
+        }
+    ],
+    "Day 98": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Organic Chemistry - Basic Principles",
+            "lecture_start": 15,
+            "lecture_end": 15
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 99": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 100": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 101": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 102": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 103": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Hydrocarbons",
+            "lecture_start": 10,
+            "lecture_end": 10
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Electrochemistry",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 104": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Electrochemistry",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 105": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Electrochemistry",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 106": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Electrochemistry",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 107": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Electrochemistry",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 108": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 109": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 110": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 111": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 112": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 113": [
+        {
+            "subject": "Chemistry",
+            "chapter": "The p-Block Elements (12)",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 114": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Coordination Compounds",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 115": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Coordination Compounds",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 116": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Coordination Compounds",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 117": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Coordination Compounds",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 118": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Coordination Compounds",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 119": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 120": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 121": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 122": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 123": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 124": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+            "lecture_start": 11,
+            "lecture_end": 11
+        },
+        {
+            "subject": "Chemistry",
+            "chapter": "Amines",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 125": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Amines",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 126": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Amines",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 127": [
+        {
+            "subject": "Chemistry",
+            "chapter": "Amines",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 128": [
+        {
+            "subject": "Maths",
+            "chapter": "Complex Numbers",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 129": [
+        {
+            "subject": "Maths",
+            "chapter": "Complex Numbers",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 130": [
+        {
+            "subject": "Maths",
+            "chapter": "Complex Numbers",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 131": [
+        {
+            "subject": "Maths",
+            "chapter": "Complex Numbers",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 132": [
+        {
+            "subject": "Maths",
+            "chapter": "Complex Numbers",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 133": [
+        {
+            "subject": "Maths",
+            "chapter": "Limits",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 134": [
+        {
+            "subject": "Maths",
+            "chapter": "Limits",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 135": [
+        {
+            "subject": "Maths",
+            "chapter": "Limits",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 136": [
+        {
+            "subject": "Maths",
+            "chapter": "Limits",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 137": [
+        {
+            "subject": "Maths",
+            "chapter": "Limits",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 138": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 139": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 140": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 141": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 142": [
+        {
+            "subject": "Maths",
+            "chapter": "Matrices",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 143": [
+        {
+            "subject": "Maths",
+            "chapter": "Matrices",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 144": [
+        {
+            "subject": "Maths",
+            "chapter": "Matrices",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 145": [
+        {
+            "subject": "Maths",
+            "chapter": "Matrices",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 146": [
+        {
+            "subject": "Maths",
+            "chapter": "Determinants",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 147": [
+        {
+            "subject": "Maths",
+            "chapter": "Determinants",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 148": [
+        {
+            "subject": "Maths",
+            "chapter": "Determinants",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 149": [
+        {
+            "subject": "Maths",
+            "chapter": "Determinants",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 150": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 151": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 152": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 153": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 154": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 155": [
+        {
+            "subject": "Maths",
+            "chapter": "Continuity and Differentiability",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 156": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 157": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 158": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 159": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 160": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 161": [
+        {
+            "subject": "Maths",
+            "chapter": "Application of Derivatives",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 162": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 163": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 164": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 165": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 166": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 9,
+            "lecture_end": 10
+        }
+    ],
+    "Day 167": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 11,
+            "lecture_end": 12
+        }
+    ],
+    "Day 168": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 13,
+            "lecture_end": 14
+        }
+    ],
+    "Day 169": [
+        {
+            "subject": "Maths",
+            "chapter": "Integrals",
+            "lecture_start": 15,
+            "lecture_end": 16
+        }
+    ],
+    "Day 170": [
+        {
+            "subject": "Maths",
+            "chapter": "Vector Algebra",
+            "lecture_start": 1,
+            "lecture_end": 2
+        }
+    ],
+    "Day 171": [
+        {
+            "subject": "Maths",
+            "chapter": "Vector Algebra",
+            "lecture_start": 3,
+            "lecture_end": 4
+        }
+    ],
+    "Day 172": [
+        {
+            "subject": "Maths",
+            "chapter": "Vector Algebra",
+            "lecture_start": 5,
+            "lecture_end": 6
+        }
+    ],
+    "Day 173": [
+        {
+            "subject": "Maths",
+            "chapter": "Vector Algebra",
+            "lecture_start": 7,
+            "lecture_end": 8
+        }
+    ],
+    "Day 174": [
+        {
+            "subject": "Maths",
+            "chapter": "Vector Algebra",
+            "lecture_start": 9,
+            "lecture_end": 9
+        },
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 175": [
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 176": [
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 177": [
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 178": [
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 8,
+            "lecture_end": 9
+        }
+    ],
+    "Day 179": [
+        {
+            "subject": "Maths",
+            "chapter": "Three Dimensional Geometry",
+            "lecture_start": 10,
+            "lecture_end": 10
+        },
+        {
+            "subject": "Maths",
+            "chapter": "Probability (Class 12)",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 180": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability (Class 12)",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ],
+    "Day 181": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability (Class 12)",
+            "lecture_start": 4,
+            "lecture_end": 5
+        }
+    ],
+    "Day 182": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability (Class 12)",
+            "lecture_start": 6,
+            "lecture_end": 7
+        }
+    ],
+    "Day 183": [
+        {
+            "subject": "Maths",
+            "chapter": "Probability (Class 12)",
+            "lecture_start": 8,
+            "lecture_end": 8
+        },
+        {
+            "subject": "Physics",
+            "chapter": "Center of Mass",
+            "lecture_start": 1,
+            "lecture_end": 1
+        }
+    ],
+    "Day 184": [
+        {
+            "subject": "Physics",
+            "chapter": "Center of Mass",
+            "lecture_start": 2,
+            "lecture_end": 3
+        }
+    ]
+}
